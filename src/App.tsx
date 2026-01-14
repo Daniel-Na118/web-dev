@@ -11,7 +11,7 @@ import RoomSearch from './pages/SearchRoom/RoomSearch';
 const App = () => {
   return (
     <div>
-      <RoomSearch />
+      {/* <RoomSearch /> */}
       <MyPage />
     </div>
   );
